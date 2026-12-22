@@ -1,0 +1,27 @@
+{
+  "name": "صلاتي وإذاعة القرآن",
+  "short_name": "صلاتي والقرآن",
+  "description": "مواقيت الصلاة والأذان التلقائي، بوصلة القبلة، وإذاعة القرآن الكريم بث مباشر",
+  "lang": "ar",
+  "dir": "rtl",
+  "start_url": "./index.html",
+  "scope": "./",
+  "display": "standalone",
+  "orientation": "portrait",
+  "background_color": "#0b1f1a",
+  "theme_color": "#0f766e",
+  "icons": [
+    {
+      "src": "./icon.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any maskable"
+    },
+    {
+      "src": "./icon.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any maskable"
+    }
+  ]
+}
